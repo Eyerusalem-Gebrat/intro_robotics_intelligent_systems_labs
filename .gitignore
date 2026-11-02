@@ -8,7 +8,6 @@ __pycache__/
 *.pyc
 
 # Editor settings and indexes, specific to each machine
-.vscode/
 .idea/
 *.swp
 *~
@@ -20,3 +19,5 @@ frames*.gv
 # Operating system files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
